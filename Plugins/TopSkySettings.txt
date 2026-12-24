@@ -56,6 +56,11 @@ HTTP_GRIB_Latitude_Min=53.5
 HTTP_GRIB_Longitude_Max=34
 HTTP_GRIB_Longitude_Min=15
 
+HTTP_NOTAM_Source=0
+HTTP_NOTAM_Server=https://notams.blip-radar.org/
+HTTP_NOTAM_Page_Prefix=api/legacy/query?loc=
+HTTP_NOTAM_Page_Suffix=
+
 HTTP_SNOWTAM_Source=EE
 
 Label_DAPs=0
